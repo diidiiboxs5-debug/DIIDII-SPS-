@@ -1,2 +1,0 @@
-# DIIDII-SPS-
-DIIDII SPS 
